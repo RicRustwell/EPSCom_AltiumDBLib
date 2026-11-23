@@ -1,0 +1,42 @@
+﻿Group	Display Name	Designator	Electrical Type	Description	Side
+1	PVIN	21	Power	Power stage input supply	Left
+1	PVIN	22	Power	Power stage input supply	Left
+1	PVIN	23	Power	Power stage input supply	Left
+1	PVIN	24	Power	Power stage input supply	Left
+1	PVIN	25	Power	Power stage input supply	Left
+1	AVIN	26	Power	Controller input supply	Left
+1	EN/UVLO	27	Input	Enable and input undervoltage lockout	Left
+1	VDD5	28	Power	Internal 5-V regulator output / optional external supply	Left
+1	BP1V5	4	Power	Internal 1.5-V regulator output	Left
+1	MSEL2	29	Input	Configuration strap: soft start and current limit	Left
+1	VSEL	30	Input	Output voltage configuration strap	Left
+1	ADRSEL	31	Input	PMBus address and sync configuration strap	Left
+1	MSEL1	32	Input	Switching frequency and compensation strap	Left
+1	PMB_DATA	2	I/O	PMBus bidirectional data	Left
+1	PMB_CLK	3	Input	PMBus clock	Left
+1	SMB_ALRT	6	Output	SMBus alert output, open drain	Left
+1	BOOT	7	Passive	Bootstrap supply connection	Right
+1	SW	8	Power	Switching node / power stage output	Right
+1	SW	9	Power	Switching node / power stage output	Right
+1	SW	10	Power	Switching node / power stage output	Right
+1	SW	11	Power	Switching node / power stage output	Right
+1	SW	12	Power	Switching node / power stage output	Right
+1	PGND	13	Power	Power stage ground	Right
+1	PGND	14	Power	Power stage ground	Right
+1	PGND	15	Power	Power stage ground	Right
+1	PGND	16	Power	Power stage ground	Right
+1	PGND	17	Power	Power stage ground	Right
+1	PGND	18	Power	Power stage ground	Right
+1	PGND	19	Power	Power stage ground	Right
+1	PGND	20	Power	Power stage ground	Right
+1	PAD	41	Power	Exposed thermal pad, connected to PGND	Right
+1	VOSNS	33	Input	Remote voltage sense positive	Right
+1	GOSNS/FLWR	34	Input	Remote voltage sense negative / follower select	Right
+1	VSHARE	35	I/O	Multiphase voltage sharing	Right
+1	NC	36	Passive	Not internally connected; connect to PGND per datasheet	Right
+1	SYNC	38	I/O	Synchronization input or output	Right
+1	BCX_CLK	39	I/O	Back-channel clock	Right
+1	BCX_DAT	40	I/O	Back-channel data	Right
+1	PGD/RST_B	1	I/O	Power good open-drain / reset input configurable	Right
+1	DRTN	5	Passive	Digital bypass return; keep separate from external AGND/PGND	Right
+1	AGND	37	Power	Analog ground	Right
